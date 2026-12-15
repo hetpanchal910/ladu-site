@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-durva-red: #e31e24;
+  --color-durva-red-bright: #fe0505;
+  --color-durva-red-hero: #ff0101;
+  --color-durva-gold: #fbbd01;
+  --color-durva-yellow: #fecc00;
+  --color-durva-grey: #2a2a2a;
+  --color-durva-muted: #696969;
+  --color-durva-ink: #333333;
+
+  --font-display: "Lobster Two", cursive;
+  --font-body: "Jost", sans-serif;
+  --font-product: "Lexend", sans-serif;
+  --font-serif-footer: "Bree Serif", serif;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Jost", sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
